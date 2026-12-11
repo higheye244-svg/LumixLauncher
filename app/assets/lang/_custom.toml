@@ -1,7 +1,7 @@
 # Custom Language File for Launcher Customizer
 
 [ejs.app]
-title = "MRS Launcher"
+title = "별빛 도화지"
 
 [ejs.landing]
 mediaHomeURL = "https://mysticred.space"
